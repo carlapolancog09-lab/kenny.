@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apple | Innovación sin límites</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="iphone.js"></script>
+
+</head>
+
+<body>
+  <header>
+    <img src="imagenes/logo.jpg" alt="Logo Apple" class="logo">
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#telefonos">Teléfonos</a></li>
+        <li><a href="#ipads">iPads</a></li>
+        <li><a href="#computadoras">Computadoras</a></li>
+        <li><a href="#cuestionario">Cuestionario</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="inicio" class="banner">
+    <img src="imagenes/banner iphone.jpg" alt="Banner Apple">
+    <div class="texto-banner" data-aos="fade-up">
+    </div>
+  </section>
+
+<section class="nosotros" data-aos="fade-up">
+  <div class="nosotros-contenedor">
+    <div class="nosotros-texto">
+      <h2>Sobre Nosotros</h2>
+      <p>
+        En <strong>Apple</strong> redefinimos la innovación. Cada producto nace de una idea simple:
+        crear tecnología que inspire y conecte a las personas. Nuestro compromiso con el diseño,
+        la sostenibilidad y la experiencia de usuario nos ha convertido en una de las marcas más
+        influyentes del mundo.
+      </p>
+
+      <div class="valores">
+        <div class="valor">
+          <h3>✨ Innovación</h3>
+          <p>Siempre avanzamos un paso más, explorando nuevas fronteras tecnológicas.</p>
+        </div>
+        <div class="valor">
+          <h3>🌍 Sostenibilidad</h3>
+          <p>Trabajamos por un futuro más verde, reduciendo el impacto ambiental.</p>
+        </div>
+        <div class="valor">
+          <h3>💡 Experiencia</h3>
+          <p>Diseñamos productos intuitivos y elegantes para todos.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="nosotros-img">
+      <img src="imagenes/banner2.png" alt="Apple team">
+    </div>
+  </div>
+</section>
+
+
+  <section id="telefonos" class="productos" data-aos="fade-up">
+    <h2>Teléfonos</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="imagenes/iphone15.webp" alt="iPhone 15 Pro">
+        <h3>iPhone 15 Pro</h3>
+        <p>Diseño de titanio, chip A17 Pro y cámara de última generación.</p>
+      </div>
+      <div class="card">
+        <img src="imagenes/iphone14.jpg" alt="iPhone 14">
+        <h3>iPhone 14</h3>
+        <p>Rendimiento y calidad en cada detalle.</p>
+      </div>
+      <div class="card">
+        <img src="imagenes/iphoneSE.jpg" alt="iPhone SE">
+        <h3>iPhone SE</h3>
+        <p>Compacto, rápido y económico.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ipads" class="productos" data-aos="fade-left">
+    <h2>iPads</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="imagenes/ipadpro.avif" alt="iPad Pro">
+        <h3>iPad Pro</h3>
+        <p>El poder de una computadora en tus manos.</p>
+      </div>
+      <div class="card">
+        <img src="imagenes/ipadai.jpg" alt="iPad Air">
+        <h3>iPad Air</h3>
+        <p>Ligero, potente y colorido.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="computadoras" class="productos" data-aos="fade-up">
+    <h2>Computadoras</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="imagenes/macbook.jpg" alt="MacBook Air M3">
+        <h3>MacBook Air M3</h3>
+        <p>Ligereza, potencia y elegancia.</p>
+      </div>
+      <div class="card">
+        <img src="imagenes/macpro.webp" alt="MacBook Pro">
+        <h3>MacBook Pro</h3>
+        <p>Para profesionales que exigen lo mejor.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cuestionario" class="cuestionario" data-aos="zoom-in">
+    <h2>Cuestionario rápido</h2>
+    <form id="formulario">
+      <label>1. ¿Qué producto Apple te interesa más?</label>
+  <select id="producto" title="Selecciona un producto">
+  <option>iPhone</option>
+  <option>iPad</option>
+  <option>MacBook</option>
+</select>
+
+      <label>2. ¿Qué color prefieres?</label>
+      <input type="text" id="color" placeholder="Ej: Azul, Plata, Negro...">
+
+      <label>3. ¿Cuál es tu presupuesto?</label>
+      <input type="number" id="presupuesto" placeholder="Monto en USD">
+
+      <button type="button" onclick="enviarFormulario()">Enviar</button>
+    </form>
+
+    <div id="resultado"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 Apple | Proyecto Académico</p>
+    <p>Contacto: contacto@apple.com | Tel: +1 829-860-9500</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="libs/aos.js"></script>
+  <script src="js/iphone.js"></script>
+
+  <script>
+    AOS.init(); // Inicializa las animaciones
+  </script>
+</body>
+</html>
